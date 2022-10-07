@@ -1,25 +1,25 @@
-### Standard[int, string , bool etc]  variable doen we in camel casing (geld voor public en private)
+Standard[int, string , bool etc]  variable doen we in camel casing (geld voor public en private)
 
-### Alle local variabels krijgen een underscore bv _enemy;
+Alle local variabels krijgen een underscore bv _enemy;
 
-### Funcions krijgen pascal casing bv GetExP
+Funcions krijgen pascal casing bv GetExP
 
-### Class krijgen ook pascal casing
 
-### Alle variabels, classes en functions moeten in het engels zijn.
+Class krijgen ook pascal casing
 
-### Als een variabel niet gebruikt hoeft te worden in andere scripts maak het private.
+Alle variabels, classes en functions moeten in het engels zijn.
 
-### Als een variabel public is en het hoeft niet in een editor aangepast te worden kunnen we [hideineditor] ervoor zetten.
+Als een variabel niet gebruikt hoeft te worden in andere scripts maak het private.
 
-### Als een variabel private is en in de inspector aangepast moet worden zet [serializedfield]
+Als een variabel public is en het hoeft niet in een editor aangepast te worden kunnen we [hideineditor] ervoor zetten.
 
-### Als je overerf van een class en de variabel alleen gebruikt in  de class waar hij van overerft zal ik het “protected“ maken.
+Als een variabel private is en in de inspector aangepast moet worden zet [serializedfield]
 
-### Als je een variabel private maak en in de inspector gezien wil worden maak het ReadOnly
+Als je overerf van een class en de variabel alleen gebruikt in  de class waar hij van overerft zal ik het “protected“ maken.
 
-### Bij afkortingen inde code plaats comment om het uit te leggen.
+Als je een variabel private maak en in de inspector gezien wil worden maak het ReadOnly
 
-### We maken geen gebruik van extra namespaces.
+Bij afkortingen inde code plaats comment om het uit te leggen.
 
-### Ongebruikte liberaries kunnen verwijderd worden.
+We maken geen gebruik van extra namespaces.
+Ongebruikte liberaries kunnen verwijderd worden.

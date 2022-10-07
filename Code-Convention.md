@@ -22,4 +22,7 @@ Als je een variabel private maak en in de inspector gezien wil worden maak het R
 Bij afkortingen inde code plaats comment om het uit te leggen.
 
 We maken geen gebruik van extra namespaces.
+
 Ongebruikte liberaries kunnen verwijderd worden.
+
+Zet alle gedeclareerde variabels, functions, start/update/awake in een aparte region. 

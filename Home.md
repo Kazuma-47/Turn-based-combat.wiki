@@ -1,6 +1,6 @@
-Welcome to the Turn-based-combat wiki!
+### Welkom bij de Final fantasy 47 Wiki.
 
-#### General Documents:
+#### Algemene Documenten:
 1. [Code Convention](wiki/Code-Convention)
 2. [Asset Convention]()
 3. [Gitflow]()

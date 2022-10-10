@@ -1,0 +1,1 @@
+hier vind je uit hoe de speler/vijanden en de base character werken

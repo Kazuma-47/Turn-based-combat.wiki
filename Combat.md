@@ -27,6 +27,7 @@ Op het UI object zitten er 2 components: <br><br>
 #### entity spawner
 ![entity spawner object](https://cdn.discordapp.com/attachments/398462594480078859/1028973894767489066/unknown.png)<br><br>
 Het doel van dit object is de informatie ophalen en de speler en vijanden spawnen die aan het gevecht moeten meedoen.
+moet slots als locaties waar enemies kunnen spawnen, base entity als basis voor beide enemies en speler en de player slot als als vaste plek voor de speler. 
 
 <a name = "GameManager"></a>
 #### Game Manager

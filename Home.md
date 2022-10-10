@@ -5,6 +5,6 @@
 2. [Asset Convention]()
 3. [Gitflow]()
 
-#### Technical Documents:
+#### Technische Documenten:
 
 1 [Combat]()

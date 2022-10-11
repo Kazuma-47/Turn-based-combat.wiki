@@ -8,4 +8,4 @@
 #### Technische Documenten:
 
 1. [Combat](wiki/Combat)
-2. [Spelers en Vijanden]()
+2. [Spelers en Vijanden](wiki/Spelers-en-Vijanden)

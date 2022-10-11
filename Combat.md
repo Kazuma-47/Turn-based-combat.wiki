@@ -1,5 +1,5 @@
 ### Combat
-In het spel zal en vijanden tegenkomen en in de combat fase van het spel belanden.
+In het spel zal en [vijanden](wiki/Spelers-en-Vijanden) tegenkomen en in de combat fase van het spel belanden.
 
 ![image of the combat scene](https://cdn.discordapp.com/attachments/398462594480078859/1028945935260196936/unknown.png)
 <br><br>

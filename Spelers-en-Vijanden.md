@@ -1,4 +1,4 @@
-hier vind je uit hoe de speler/vijanden en de base character werken. <br><br>
+hier vind je uit hoe de vijanden en de base character werken. <br><br>
 
 elke character heeft standaard 1 script die voor de sprites en stats zorgt:<br>
 ![Base Character](https://cdn.discordapp.com/attachments/505553776523083777/1029291086595760198/unknown.png)<br>

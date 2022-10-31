@@ -4,7 +4,6 @@ Alle local variabels krijgen een underscore bv _enemy;
 
 Funcions krijgen pascal casing bv GetExP
 
-
 Class krijgen ook pascal casing
 
 Alle variabels, classes en functions moeten in het engels zijn.
@@ -25,4 +24,6 @@ We maken geen gebruik van extra namespaces.
 
 Ongebruikte liberaries kunnen verwijderd worden.
 
-Zet alle gedeclareerde variabels, functions, start/update/awake in een aparte region. 
+Zet alle gedeclareerde variabels en start/update/awake in een aparte region. 
+
+Bij functies staan de brackets met een enter onder de functie

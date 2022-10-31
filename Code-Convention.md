@@ -26,4 +26,6 @@ Ongebruikte liberaries kunnen verwijderd worden.
 
 Zet alle gedeclareerde variabels en start/update/awake in een aparte region. 
 
-Bij functies staan de brackets met een enter onder de functie
+Bij functies staan de brackets met een enter onder de functie.
+
+Zet enters tussen kopjes, bijvoorbeeld tussen de functies en de variabelen groep.

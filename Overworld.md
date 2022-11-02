@@ -1,0 +1,1 @@
+uitleg met links naar de dingen die we in de overworld zetten
